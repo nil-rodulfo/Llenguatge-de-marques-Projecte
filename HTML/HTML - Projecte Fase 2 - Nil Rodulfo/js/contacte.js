@@ -4,6 +4,11 @@ const formulari = document.querySelector("#formulariContacte");
 formulari.addEventListener("submit", (event) => {
   event.preventDefault();
 
+  const missatgesError = document.getElementsByClassName("formError");
+  while (missatgesError.length > 0) missatgesError[0].remove();
+  const requadres = document.getElementsByClassName("requadreError");
+  while (requadres.length > 0) requadres[0].classList.remove("requadreError");
+
   let valid = true
 
   const nom = document.querySelector("#formName");
@@ -21,10 +26,10 @@ formulari.addEventListener("submit", (event) => {
   const regexMail = /^[^\s@]+@[^\s@]+\.[^\s@]+$/;
   if (!regexMail.test(email.value.trim())) {
     const error_mail = document.createElement("span");
-    error_mail.classList.add("formError")
+    error_mail.classList.add("formError");
     error_mail.textContent = "Error mail";
 
-    email.style.border = "1px solid red"
+    email.classList.add("requadreError");
     email.after(error_mail);
 
     valid = false

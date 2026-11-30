@@ -34,6 +34,10 @@
     background-color: #171717;
 }
 
+.dark-mode form {
+    background-color:#777777;
+}
+
 /* Color de fons de la pàgina */
 html {
     background-color: var(--color-fons);
@@ -236,10 +240,6 @@ h2 {
     margin: 5%;
 }
 
-.formError {
-    color: red;
-    font-size: small;
-}
 /* TAULES */
 th,
 td {
@@ -360,6 +360,15 @@ form input[type="reset"]:hover {
 form input[type="submit"]:active,
 form input[type="reset"]:active {
     background-color: var(--secundari-fosc);
+}
+
+.formError {
+    color: red;
+    font-size: small;
+}
+
+.requadreError {
+    border: 1px solid red;
 }
 
 /* MAPA */
