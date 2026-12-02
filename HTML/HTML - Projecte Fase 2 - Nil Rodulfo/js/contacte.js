@@ -12,10 +12,10 @@ formulari.addEventListener("submit", (event) => {
   let valid = true
 
   const nom = document.querySelector("#formName");
-  if (nom.value.trim().length < 3) {
+  if (nom.value.trim().length < 2) {
     const error_nom = document.createElement("span");
     error_nom.classList.add("formError")
-    error_nom.textContent = "Error nom";
+    error_nom.textContent = "El nom ha de tindre més de dos caràcters.";
 
     nom.after(error_nom);
 
@@ -27,7 +27,7 @@ formulari.addEventListener("submit", (event) => {
   if (!regexMail.test(email.value.trim())) {
     const error_mail = document.createElement("span");
     error_mail.classList.add("formError");
-    error_mail.textContent = "Error mail";
+    error_mail.textContent = "El format del correu és incorrecte.";
 
     email.classList.add("requadreError");
     email.after(error_mail);
@@ -36,13 +36,64 @@ formulari.addEventListener("submit", (event) => {
   }
 
   const telefon = document.querySelector("#phone");
-  const regexTelf = /^(\+[0-9]{1,3} )?[0-9]{7,12}$/;
+  const regexTelf = /^(\+[0-9]{1,3} )?[0-9 ]{7,15}$/;
   if (!regexTelf.test(telefon.value.trim())) {
-    const error_mail = document.createElement("span");
-    error_mail.classList.add("formError")
-    error_mail.textContent = "Error telf";
+    const error_tlf = document.createElement("span");
+    error_tlf.classList.add("formError")
+    error_tlf.textContent = "Format del telèfon incorrecte.";
 
-    telefon.after(error_mail);
+    telefon.after(error_tlf);
+
+    valid = false
+  }
+
+  const motiuConsulta = document.querySelector("#motiuConsulta")
+  if (motiuConsulta.value == "") {
+    const error_motiu = document.createElement("span");
+    error_motiu.classList.add("formError")
+    error_motiu.textContent = "S'ha de seleccionar un motiu.";
+
+    motiuConsulta.after(error_motiu);
+
+    valid = false
+  }
+
+  const opcioEscollida = document.querySelector(
+  '#metodeContacte input[type="radio"]:checked'
+  ) !== null;
+
+  const caixaMetode = document.querySelector("#metodeContacte")
+
+  if (!opcioEscollida) {
+    const error_metode = document.createElement("span");
+    error_metode.classList.add("formError")
+    error_metode.textContent = "S'ha de seleccionar un mètode de contacte.";
+
+    caixaMetode.after(error_metode);
+
+    valid = false
+  }
+
+  const missatge = document.querySelector("#missatge")
+
+  if (missatge.value.trim() == "") {
+    const error_missatge = document.createElement("span");
+    error_missatge.classList.add("formError")
+    error_missatge.textContent = "El missatge no pot estar buit.";
+
+    missatge.after(error_missatge);
+
+    valid = false
+  }
+
+  const politicaPrivacitat = document.querySelector("#politicaPrivacitat")
+  const labelPolitica = document.querySelector("#labelPolitica")
+  if (!politicaPrivacitat.checked) {
+    const error_politica = document.createElement("span");
+    error_politica.classList.add("formError")
+    error_politica.textContent = "S'ha d'acceptar la política de privacitat.";
+
+    labelPolitica.after(error_politica);
 
     valid = false
   }
