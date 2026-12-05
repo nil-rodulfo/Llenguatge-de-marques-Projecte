@@ -108,6 +108,50 @@ formulari.addEventListener("submit", (event) => {
   }
 
   if (valid) {
+    const resum = crearResum(nom.value.trim(), email.value.trim(), telefon.value.trim(), motiuConsulta.value, "metodeContacte.")
+
+    const resums = document.getElementsByClassName("resum");
+    while (resums.length > 0) resums[0].remove();
+
+    formulari.after(resum)
     formulari.reset();
   }
 });
+
+function crearResum(nomCognoms, correu, telefon, motiu, metodeContacte) {
+  const resum = document.createElement("section")
+  resum.classList.add("resum")
+
+  const titolagraiment = document.createElement("h3")
+  titolagraiment.textContent = "Gràcies per contactar-nos"
+  resum.appendChild(titolagraiment)
+
+  const dadesIntroduides = document.createElement("ul")
+    const liNom = document.createElement("li")
+    liNom.textContent = "Nom i cognoms: " + nomCognoms
+    dadesIntroduides.appendChild(liNom)
+
+    const liCorreu = document.createElement("li")
+    liCorreu.textContent = "Correu electrònic: " + correu
+    dadesIntroduides.appendChild(liCorreu)
+
+    const liTelf = document.createElement("li")
+    liTelf.textContent = "Telèfon: " + telefon
+    dadesIntroduides.appendChild(liTelf)
+
+    const liMotiu = document.createElement("li")
+    liMotiu.textContent = "Motiu de consulta: " + motiu
+    dadesIntroduides.appendChild(liMotiu)
+
+    const liMetode = document.createElement("li")
+    liMetode.textContent = "Mètode de contacte: " + metodeContacte
+    dadesIntroduides.appendChild(liMetode)
+  
+  resum.appendChild(dadesIntroduides)
+
+  const missatgeAgraiment = document.createElement("p")
+  missatgeAgraiment.textContent = "Moltes gràcies " + nomCognoms + " per contactar-nos. Et contactarem de volta tan aviat com puguem"
+  resum.appendChild(missatgeAgraiment)
+
+  return resum
+}

@@ -28,7 +28,7 @@ const PRODUCTES = [
     genere: "Accesoris",
     caracteristiques: ["Geolocalització", "Navegació", "Posicionament per satèl·lit"],
     preu: 299.99,
-    valoracio: 4.8,
+    valoracio: 3.9,
     estoc: 3,
     imatge: "img/flipper.png",
     descripcio: "Mòdul GPS per obtenir dades de localització i integrar sistemes de navegació en projectes electrònics. Característica destacada: Compatible amb múltiples dispositius."
@@ -39,7 +39,7 @@ const PRODUCTES = [
     genere: "Electrònica",
     caracteristiques: ["Wi-Fi", "Bluetooth", "Microcontrolador integrat"],
     preu: 59.99,
-    valoracio: 4.8,
+    valoracio: 4.7,
     estoc: 0,
     imatge: "img/esp32.jpg",
     descripcio: "Placa de desenvolupament ideal per a projectes IoT, domòtica i sistemes electrònics connectats."
@@ -50,7 +50,7 @@ const PRODUCTES = [
     genere: "Electrònica",
     caracteristiques: ["Peces de muntatge", "Motors", "Components electrònics"],
     preu: 29.99,
-    valoracio: 4.8,
+    valoracio: 4.5,
     estoc: 3,
     imatge: "img/kitrobotica.jpg",
     descripcio: "Kit educatiu per aprendre els conceptes bàsics de robòtica, programació i electrònica."
@@ -83,7 +83,7 @@ const PRODUCTES = [
     genere: "Perifèrics",
     caracteristiques: ["Il·luminació RGB", "Tecles ergonòmiques", "Connexió USB"],
     preu: 49.99,
-    valoracio: 4.8,
+    valoracio: 3.8,
     estoc: 1,
     imatge: "img/teclatrgb.jpg",
     descripcio: "Teclat amb il·luminació RGB ideal per escriure, jugar i personalitzar l'escriptori."
@@ -94,7 +94,7 @@ const PRODUCTES = [
     genere: "Dispositius",
     caracteristiques: ["Emmagatzematge d'1 TB", "Alta velocitat de transferència"],
     preu: 129.99,
-    valoracio: 4.8,
+    valoracio: 2.8,
     estoc: 4,
     imatge: "img/ssd1tb.jpg",
     descripcio: "Unitat d'emmagatzematge SSD ràpida i eficient per guardar fitxers, programes i documents."
@@ -127,7 +127,7 @@ const PRODUCTES = [
     genere: "Accesoris",
     caracteristiques: ["Alimentació portàtil", "Càrrega de dispositius electrònics"],
     preu: 79.99,
-    valoracio: 4.8,
+    valoracio: 3.4,
     estoc: 13,
     imatge: "img/bateriaportatil.jpg",
     descripcio: "Bateria externa ideal per carregar dispositius electrònics quan no tens accés a una presa de corrent."
