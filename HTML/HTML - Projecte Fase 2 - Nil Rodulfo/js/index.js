@@ -54,6 +54,26 @@ function creaTargeta(producte) {
       descripcioTargeta.textContent = producte.descripcio;
       aEnglobador.appendChild(descripcioTargeta);
 
+      const estoc = document.createElement("p")
+      estoc.classList.add("estoc")
+      const estocProd = producte.estoc
+      if (estocProd <= 0) {
+        estoc.textContent = "Esgotat"
+      }
+      else {
+        if (estocProd == 1) {estoc.textContent = "1 unitat restant"}
+        else {estoc.textContent = estocProd + " unitats restants"}
+      }
+      
+      aEnglobador.appendChild(estoc)
+    
+    if (estocProd <= 0) {
+      articleProducte.classList.add("esgotat")
+    }
+    else if (estocProd < 5) {
+      articleProducte.classList.add("poc-estoc")
+    }
+    
     articleProducte.appendChild(aEnglobador);
 
   return articleProducte;

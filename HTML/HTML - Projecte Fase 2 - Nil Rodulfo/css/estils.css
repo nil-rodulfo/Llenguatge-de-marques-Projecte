@@ -138,6 +138,14 @@ h2 {
     letter-spacing: -1px;
 }
 
+#boto-tema {
+    background: transparent;
+    border: none;
+    font-size: 1.25rem;
+    cursor: pointer;
+    padding: 8px;
+}
+
 /* CATÀLEG */
 .catalogo {
     display: grid; /* Fa que els productes es mostrin en forma de graella */
@@ -159,6 +167,33 @@ h2 {
     transition: transform 0.25s; /* Especifica quan tarda a fer-se la transformació */
 }
 
+.producto .estoc {
+    color: green;
+}
+
+.poc-estoc {
+    border: 1px solid #f59e0b;
+    background-color: #fcf3f3;
+    border-radius: 12px;
+}
+
+.dark-mode .poc-estoc {
+    background-color: #452004;
+}
+
+.poc-estoc .estoc {
+    color: red;
+}
+
+.esgotat {
+    opacity: 0.6;
+}
+
+.esgotat .estoc {
+    color: grey;
+}
+
+
 .producto a {
     text-decoration: none;
 }
@@ -176,6 +211,10 @@ h2 {
     background-color: var(--color-gris);
     border-radius: 0.25rem; /* Arrodoneix les cantonades de la imatge */
     box-shadow: 0 0 5px rgba(0, 0, 0, 0.1); /* Li posa una ombra a l'imatge, perque destaqui lleugerament */
+}
+
+.esgotat img {
+    filter: grayscale(100%);
 }
 
 /* INFORMACIÓ DELS PRODUCTES */

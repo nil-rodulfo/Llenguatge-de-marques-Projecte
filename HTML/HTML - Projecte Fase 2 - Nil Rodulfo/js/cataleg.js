@@ -18,7 +18,7 @@ const PRODUCTES = [
     caracteristiques: ["Placa de desenvolupament", "Microcontrolador", "Entrades/sortides digitals"],
     preu: 499.99,
     valoracio: 4.8,
-    estoc: 15,
+    estoc: 5,
     imatge: "img/arduino.png",
     descripcio: "Placa electrònica programable ideal per crear projectes de robòtica, automatització i electrònica."
   },
@@ -29,7 +29,7 @@ const PRODUCTES = [
     caracteristiques: ["Geolocalització", "Navegació", "Posicionament per satèl·lit"],
     preu: 299.99,
     valoracio: 4.8,
-    estoc: 8,
+    estoc: 3,
     imatge: "img/flipper.png",
     descripcio: "Mòdul GPS per obtenir dades de localització i integrar sistemes de navegació en projectes electrònics. Característica destacada: Compatible amb múltiples dispositius."
   },
@@ -40,7 +40,7 @@ const PRODUCTES = [
     caracteristiques: ["Wi-Fi", "Bluetooth", "Microcontrolador integrat"],
     preu: 59.99,
     valoracio: 4.8,
-    estoc: 20,
+    estoc: 0,
     imatge: "img/esp32.jpg",
     descripcio: "Placa de desenvolupament ideal per a projectes IoT, domòtica i sistemes electrònics connectats."
   },
@@ -51,7 +51,7 @@ const PRODUCTES = [
     caracteristiques: ["Peces de muntatge", "Motors", "Components electrònics"],
     preu: 29.99,
     valoracio: 4.8,
-    estoc: 25,
+    estoc: 3,
     imatge: "img/kitrobotica.jpg",
     descripcio: "Kit educatiu per aprendre els conceptes bàsics de robòtica, programació i electrònica."
   },
@@ -84,7 +84,7 @@ const PRODUCTES = [
     caracteristiques: ["Il·luminació RGB", "Tecles ergonòmiques", "Connexió USB"],
     preu: 49.99,
     valoracio: 4.8,
-    estoc: 18,
+    estoc: 1,
     imatge: "img/teclatrgb.jpg",
     descripcio: "Teclat amb il·luminació RGB ideal per escriure, jugar i personalitzar l'escriptori."
   },
@@ -95,7 +95,7 @@ const PRODUCTES = [
     caracteristiques: ["Emmagatzematge d'1 TB", "Alta velocitat de transferència"],
     preu: 129.99,
     valoracio: 4.8,
-    estoc: 14,
+    estoc: 4,
     imatge: "img/ssd1tb.jpg",
     descripcio: "Unitat d'emmagatzematge SSD ràpida i eficient per guardar fitxers, programes i documents."
   },
@@ -106,7 +106,7 @@ const PRODUCTES = [
     caracteristiques: ["Pantalla de 24 polzades", "Alta qualitat d'imatge"],
     preu: 349.99,
     valoracio: 4.8,
-    estoc: 7,
+    estoc: 0,
     imatge: "img/monitor.jpg",
     descripcio: "Monitor ideal per treballar, estudiar, jugar i gaudir de continguts multimèdia."
   },

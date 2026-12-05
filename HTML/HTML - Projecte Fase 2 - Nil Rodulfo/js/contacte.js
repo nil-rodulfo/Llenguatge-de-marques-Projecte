@@ -1,5 +1,7 @@
 // Validació del formulari de contacte (contacte.html).
 const formulari = document.querySelector("#formulariContacte");
+const saltLinia = document.createElement("br")
+saltLinia.classList.add("formError")
 
 formulari.addEventListener("submit", (event) => {
   event.preventDefault();
@@ -18,6 +20,7 @@ formulari.addEventListener("submit", (event) => {
     error_nom.textContent = "El nom ha de tindre més de dos caràcters.";
 
     nom.after(error_nom);
+    nom.after(saltLinia.cloneNode())
 
     valid = false
   }
@@ -31,6 +34,7 @@ formulari.addEventListener("submit", (event) => {
 
     email.classList.add("requadreError");
     email.after(error_mail);
+    email.after(saltLinia.cloneNode())
 
     valid = false
   }
@@ -43,6 +47,7 @@ formulari.addEventListener("submit", (event) => {
     error_tlf.textContent = "Format del telèfon incorrecte.";
 
     telefon.after(error_tlf);
+    telefon.after(saltLinia.cloneNode())
 
     valid = false
   }
@@ -54,6 +59,7 @@ formulari.addEventListener("submit", (event) => {
     error_motiu.textContent = "S'ha de seleccionar un motiu.";
 
     motiuConsulta.after(error_motiu);
+    motiuConsulta.after(saltLinia.cloneNode())
 
     valid = false
   }
@@ -70,6 +76,7 @@ formulari.addEventListener("submit", (event) => {
     error_metode.textContent = "S'ha de seleccionar un mètode de contacte.";
 
     caixaMetode.after(error_metode);
+    caixaMetode.after(saltLinia.cloneNode())
 
     valid = false
   }
@@ -82,6 +89,7 @@ formulari.addEventListener("submit", (event) => {
     error_missatge.textContent = "El missatge no pot estar buit.";
 
     missatge.after(error_missatge);
+    missatge.after(saltLinia.cloneNode())
 
     valid = false
   }
@@ -94,8 +102,12 @@ formulari.addEventListener("submit", (event) => {
     error_politica.textContent = "S'ha d'acceptar la política de privacitat.";
 
     labelPolitica.after(error_politica);
+    labelPolitica.after(saltLinia.cloneNode())
 
     valid = false
   }
-  formulari.reset();
+
+  if (valid) {
+    formulari.reset();
+  }
 });
