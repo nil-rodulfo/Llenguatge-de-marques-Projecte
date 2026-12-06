@@ -167,7 +167,7 @@ h2 {
     transition: transform 0.25s; /* Especifica quan tarda a fer-se la transformació */
 }
 
-.producto .estoc {
+.producto .estoc, .estoc-normal {
     color: green;
 }
 
@@ -181,15 +181,18 @@ h2 {
     background-color: #452004;
 }
 
-.poc-estoc .estoc {
+.poc-estoc .estoc, .estoc-baix {
     color: red;
 }
 
 .esgotat {
     opacity: 0.6;
 }
+.dark-mode .esgotat {
+    opacity: 0.4;
+}
 
-.esgotat .estoc {
+.esgotat .estoc, .estoc-esgotat {
     color: grey;
 }
 
@@ -279,6 +282,13 @@ h2 {
     margin: 5%;
 }
 
+.estoc-text {
+    font-size: 1.25rem;
+    font-weight: bold;
+}
+
+
+
 /* TAULES */
 th,
 td {
@@ -329,6 +339,21 @@ table .opcio {
     display: grid;
     grid-template-columns: repeat(2, 1fr);
     gap: 4rem;
+}
+
+.resum {
+    border: 1px solid var(--secundari-clar);
+    background-color: var(--secundari-clar);
+
+    margin-top: 20px;
+    border-radius: 15px;
+    padding-left: 20px;
+    padding-top: 6px;
+
+}
+
+.dark-mode .resum {
+    background-color: var(--color-secundari);
 }
 
 form {

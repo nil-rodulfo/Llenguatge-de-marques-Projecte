@@ -1,3 +1,4 @@
+
 // Dades del catàleg: un objecte per producte.
 const PRODUCTES = [
   {
@@ -9,6 +10,7 @@ const PRODUCTES = [
     valoracio: 4.8,
     estoc: 10,
     imatge: "img/flipper.png",
+    url: "https://flipperzero.one/",
     descripcio: "Dispositiu multifuncional per a hackers. RFID, infrarojos, GPIO i tot el necessari."
   },
   {
@@ -20,6 +22,7 @@ const PRODUCTES = [
     valoracio: 4.8,
     estoc: 5,
     imatge: "img/arduino.png",
+    url: "https://www.arduino.cc/",
     descripcio: "Placa electrònica programable ideal per crear projectes de robòtica, automatització i electrònica."
   },
   {
@@ -30,7 +33,8 @@ const PRODUCTES = [
     preu: 299.99,
     valoracio: 3.9,
     estoc: 3,
-    imatge: "img/flipper.png",
+    imatge: "img/gps.jpg",
+    url: "https://ca.wikipedia.org/wiki/Sistema_de_posicionament_global",
     descripcio: "Mòdul GPS per obtenir dades de localització i integrar sistemes de navegació en projectes electrònics. Característica destacada: Compatible amb múltiples dispositius."
   },
   {
@@ -42,6 +46,7 @@ const PRODUCTES = [
     valoracio: 4.7,
     estoc: 0,
     imatge: "img/esp32.jpg",
+    url: "https://www.espressif.com/",
     descripcio: "Placa de desenvolupament ideal per a projectes IoT, domòtica i sistemes electrònics connectats."
   },
   {
@@ -53,6 +58,7 @@ const PRODUCTES = [
     valoracio: 4.5,
     estoc: 3,
     imatge: "img/kitrobotica.jpg",
+    url: "https://ca.wikipedia.org/wiki/Rob%C3%B2tica",
     descripcio: "Kit educatiu per aprendre els conceptes bàsics de robòtica, programació i electrònica."
   },
   {
@@ -64,6 +70,7 @@ const PRODUCTES = [
     valoracio: 4.8,
     estoc: 12,
     imatge: "img/kitcables.jpg",
+    url: "https://ca.wikipedia.org/wiki/Circuit_electr%C3%B2nic",
     descripcio: "Kit de cablejat amb diferents components per connectar i muntar circuits electrònics. Característica destacada: Compatible amb múltiples dispositius."
   },
   {
@@ -75,6 +82,7 @@ const PRODUCTES = [
     valoracio: 4.8,
     estoc: 10,
     imatge: "img/pi5.jpg",
+    url: "https://www.raspberrypi.com/products/raspberry-pi-5/",
     descripcio: "Ordinador de mida reduïda ideal per a projectes de programació, servidors i automatització."
   },
   {
@@ -86,6 +94,7 @@ const PRODUCTES = [
     valoracio: 3.8,
     estoc: 1,
     imatge: "img/teclatrgb.jpg",
+    url: "https://ca.wikipedia.org/wiki/Teclat_d%27ordinador",
     descripcio: "Teclat amb il·luminació RGB ideal per escriure, jugar i personalitzar l'escriptori."
   },
   {
@@ -97,6 +106,7 @@ const PRODUCTES = [
     valoracio: 2.8,
     estoc: 4,
     imatge: "img/ssd1tb.jpg",
+    url: "https://ca.wikipedia.org/wiki/Unitat_d%27estat_s%C3%B2lid",
     descripcio: "Unitat d'emmagatzematge SSD ràpida i eficient per guardar fitxers, programes i documents."
   },
   {
@@ -108,6 +118,7 @@ const PRODUCTES = [
     valoracio: 4.8,
     estoc: 0,
     imatge: "img/monitor.jpg",
+    url: "https://ca.wikipedia.org/wiki/Monitor_d%27ordinador",
     descripcio: "Monitor ideal per treballar, estudiar, jugar i gaudir de continguts multimèdia."
   },
   {
@@ -119,6 +130,7 @@ const PRODUCTES = [
     valoracio: 4.8,
     estoc: 16,
     imatge: "img/adaptadorusbc.jpg",
+    url: "https://www.usb.org/usb-charger-pd",
     descripcio: "Adaptador per ampliar les opcions de connexió i connectar perifèrics a dispositius compatibles."
   },
   {
@@ -130,6 +142,7 @@ const PRODUCTES = [
     valoracio: 3.4,
     estoc: 13,
     imatge: "img/bateriaportatil.jpg",
+    url: "https://ca.wikipedia.org/wiki/Bateria_el%C3%A8ctrica",
     descripcio: "Bateria externa ideal per carregar dispositius electrònics quan no tens accés a una presa de corrent."
   }
 ];

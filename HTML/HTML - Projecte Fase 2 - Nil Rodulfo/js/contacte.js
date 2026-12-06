@@ -1,8 +1,14 @@
 // Validació del formulari de contacte (contacte.html).
 const formulari = document.querySelector("#formulariContacte");
+
+// Element per salts de línia esborrable
 const saltLinia = document.createElement("br")
 saltLinia.classList.add("formError")
 
+/* Funció que s'executa quan es clica el botó d'enviar. 
+  Verifica si les dades són correctes, mostrant un missatge indicant si no ho són
+  Si totes són correctes, treu els resums anteriors ,crida la funció per crear el resum nou
+  i el posa a sota seu */
 formulari.addEventListener("submit", (event) => {
   event.preventDefault();
 
@@ -53,7 +59,7 @@ formulari.addEventListener("submit", (event) => {
   }
 
   const motiuConsulta = document.querySelector("#motiuConsulta")
-  if (motiuConsulta.value == "") {
+  if (motiuConsulta.value === "") {
     const error_motiu = document.createElement("span");
     error_motiu.classList.add("formError")
     error_motiu.textContent = "S'ha de seleccionar un motiu.";
@@ -70,6 +76,9 @@ formulari.addEventListener("submit", (event) => {
 
   const caixaMetode = document.querySelector("#metodeContacte")
 
+  const quinaOpcio = document.querySelector('input[name="contacte"]:checked').value;
+
+
   if (!opcioEscollida) {
     const error_metode = document.createElement("span");
     error_metode.classList.add("formError")
@@ -83,7 +92,7 @@ formulari.addEventListener("submit", (event) => {
 
   const missatge = document.querySelector("#missatge")
 
-  if (missatge.value.trim() == "") {
+  if (missatge.value.trim() === "") {
     const error_missatge = document.createElement("span");
     error_missatge.classList.add("formError")
     error_missatge.textContent = "El missatge no pot estar buit.";
@@ -108,7 +117,7 @@ formulari.addEventListener("submit", (event) => {
   }
 
   if (valid) {
-    const resum = crearResum(nom.value.trim(), email.value.trim(), telefon.value.trim(), motiuConsulta.value, "metodeContacte.")
+    const resum = crearResum(nom.value.trim(), email.value.trim(), telefon.value.trim(), motiuConsulta.value, quinaOpcio)
 
     const resums = document.getElementsByClassName("resum");
     while (resums.length > 0) resums[0].remove();
@@ -118,6 +127,7 @@ formulari.addEventListener("submit", (event) => {
   }
 });
 
+/* Funció que rep les dades, una vegada verificades, i les formata en un petit resum */
 function crearResum(nomCognoms, correu, telefon, motiu, metodeContacte) {
   const resum = document.createElement("section")
   resum.classList.add("resum")
@@ -150,7 +160,7 @@ function crearResum(nomCognoms, correu, telefon, motiu, metodeContacte) {
   resum.appendChild(dadesIntroduides)
 
   const missatgeAgraiment = document.createElement("p")
-  missatgeAgraiment.textContent = "Moltes gràcies " + nomCognoms + " per contactar-nos. Et contactarem de volta tan aviat com puguem"
+  missatgeAgraiment.textContent = nomCognoms + ", moltes gràcies per contactar-nos. S'ha rebut el teu missatge i et contactarem de volta tan aviat com puguem."
   resum.appendChild(missatgeAgraiment)
 
   return resum

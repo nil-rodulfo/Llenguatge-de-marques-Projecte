@@ -1,0 +1,7 @@
+En aquesta web, s'utilitzen les següents funcions:
+- crearResum (contacte.js) -> A partir de les dades del formulari, ja validat, crea i retorna un element **\<section\>**, que recull les dades de l'usuari, i afegeix un missatge d'agraïment personalitzat.
+- submit (contacte.js) -> Arrow function que s'executa cada vegada que es clica el botó d'enviar el formulari. Valida les dades introduïdes, indica els errors i, si tot és correcte, genera el resum.
+- ompleFitxa (fitxa.js) -> Funció que rep un objecte *producte* corresponent a l'URL de la pàgina, a partir del qual omple la pàgina web amb les seves dades.
+- creaTargeta (index.js) -> Funció que rep un objecte *producte*, a partir del qual construeix una targeta (\<article\>) amb les seves dades, donant-li els estils corresponents.
+- filtraProductes (index.js) -> Funció que s'executa en **cada canvi dels filtres**. Recorre els productes de la botiga, i dibuixa els que compleixin amb els filtres. Porta compte dels dibuixats, i ho mostra per pantalla.
+- canviarTema (tema.js) -> Funció que alterna el tema visual de la pàgina entre fosc i clar. També canvia l'icona que utilitza el botó, de manera que reflecteixi a quin tema és posarà si es clica.

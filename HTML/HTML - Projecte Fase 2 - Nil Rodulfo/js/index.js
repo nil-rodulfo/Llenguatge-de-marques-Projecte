@@ -2,7 +2,9 @@
 
 const cataleg = document.getElementsByClassName("catalogo")[0]
 
-// Crea l'<article> d'un producte amb la mateixa estructura que a RA2.
+// Crea l'<article> corresponent al producte que se li passi, amb totes les dades necessàries
+// També li pot donar tres classes diferents depenent de l'estoc (estoc normal, poc estoc o esgotat)
+// Que cambiaran la manera en que es veu la targeta
 function creaTargeta(producte) {
   const articleProducte = document.createElement("article");
   articleProducte.classList.add("producto");
@@ -12,6 +14,7 @@ function creaTargeta(producte) {
 
       const imatgeTargeta = document.createElement("img");
       imatgeTargeta.src = producte.imatge;
+      imatgeTargeta.alt = "Imatge de " + producte.titol
       aEnglobador.appendChild(imatgeTargeta);
 
       const titolTargeta = document.createElement("h2");
@@ -61,7 +64,7 @@ function creaTargeta(producte) {
         estoc.textContent = "Esgotat"
       }
       else {
-        if (estocProd == 1) {estoc.textContent = "1 unitat restant"}
+        if (estocProd === 1) {estoc.textContent = "1 unitat restant"}
         else {estoc.textContent = estocProd + " unitats restants"}
       }
       
@@ -79,23 +82,22 @@ function creaTargeta(producte) {
   return articleProducte;
 }
 
-// Esborra el catàleg i el torna a pintar amb la llista rebuda.
-function pintaCataleg(llista) {
-  llista.forEach((producte) => cataleg.appendChild(creaTargeta(producte)));
-}
-
-// Aplica alhora la cerca per títol i el filtre per gènere i repinta.
+// Quan canvii qualsevol dels filtres, es torna a repintar el catàleg, acord als nous canvis.
 const cercaTitol = document.getElementById("cercaTitol");
 cercaTitol.addEventListener('input', filtraProductes);
-
 const cercaCategoria = document.getElementById("cercaCategoria");
 cercaCategoria.addEventListener('change', filtraProductes);
 
+// Element que s'usarà en cas que no hi hagi productes
 const senseProductes = document.createElement("p");
 senseProductes.textContent = "No hi ha productes amb aquestes especificacions";
 
+// Per poder afegir elements just a sota seu
 const menuCerca = document.getElementById("cerca");
 
+/* Primer, elimina les targetes o missatges ja existents, per començar amb tot buit.
+A partir dels dos filtres (titol i categoria), mostra els productes que s'adpatin a aquestes característiques
+També mostra el nombre de productes que es mostren, i un missatge alternatiu en cas que no hi hagi. */
 function filtraProductes() {
   cataleg.replaceChildren();
   const titolBuscar = cercaTitol.value.toLowerCase();
@@ -124,4 +126,5 @@ function filtraProductes() {
   }
 }
 
+// S'executa únicament en iniciar la pàgina, per emplenar-la amb tots els productes disponibles
 filtraProductes();
