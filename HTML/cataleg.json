@@ -1,0 +1,325 @@
+{
+    "nom": "Tech & Variables",
+    "moneda": "EUR",
+    "ultimaActualitzacio": "09/12/2026",
+    "catalegs": [
+        {
+            "tipus": "Electrònica",
+            "productes": [
+                {
+                    "codi": "PR001",
+                    "nom": "Flipper Zero",
+                    "categories": [
+                        "Hacking",
+                        "Xarxes",
+                        "Eina"
+                    ],
+                    "tags": [
+                        "RFID",
+                        "NFC",
+                        "Infrarroig",
+                        "Portàtil"
+                    ],
+                    "opcions": [],
+                    "preu": 185,
+                    "valoracio": 4.3,
+                    "estoc": 8,
+                    "incorporacio": {
+                        "dataIncorporacio": "01/01/1970",
+                        "dataIniciPreventa": "25/12/1969"
+                    },
+                    "descripcio": "Dispositiu portàtil multifuncional pensat per interactuar amb sistemes de control d'accés i diferents protocols sense fil."
+                },
+                {
+                    "codi": "PR002",
+                    "nom": "Raspberry Pi 5",
+                    "categories": [
+                        "Informàtica",
+                        "Microordinadors",
+                        "Programació"
+                    ],
+                    "tags": [
+                        "Microordinador",
+                        "Linux",
+                        "GPIO"
+                    ],
+                    "opcions": [
+                        {
+                            "tipus": "RAM",
+                            "valorsPossibles": [
+                                "4 GB",
+                                "8 GB"
+                            ]
+                        }
+                    ],
+                    "preu": 89.90,
+                    "valoracio": 4.8,
+                    "estoc": 15,
+                    "incorporacio": {
+                        "dataIncorporacio": "15/09/2026",
+                        "dataIniciPreventa": "08/09/2026"
+                    },
+                    "descripcio": "Microordinador compacte amb gran capacitat de processament, connexions GPIO i suport per a diferents sistemes operatius."
+                },
+                {
+                    "codi": "PR003",
+                    "nom": "Arduino R4 WiFi",
+                    "categories": [
+                        "Microcontroladors",
+                        "Programació",
+                        "IoT"
+                    ],
+                    "tags": [
+                        "Microcontrolador",
+                        "WiFi",
+                        "Bluetooth",
+                        "GPIO"
+                    ],
+                    "opcions": [],
+                    "preu": 27.50,
+                    "valoracio": 4.6,
+                    "estoc": 31,
+                    "incorporacio": {
+                        "dataIncorporacio": "18/09/2026",
+                        "dataIniciPreventa": "11/09/2026"
+                    },
+                    "descripcio": "Placa de desenvolupament amb microcontrolador, connectivitat sense fil i múltiples entrades i sortides digitals i analògiques."
+                },
+                {
+                    "codi": "PR004",
+                    "nom": "Mòdul GPS",
+                    "categories": [
+                        "GPS",
+                        "Navegació i posicionament"
+                    ],
+                    "tags": [
+                        "GPS",
+                        "GPIO",
+                        "Satèl·lit",
+                        "Ubicació"
+                    ],
+                    "opcions": [],
+                    "preu": 14.95,
+                    "valoracio": 3.8,
+                    "estoc": 23,
+                    "incorporacio": {
+                        "dataIncorporacio": "20/09/2026",
+                        "dataIniciPreventa": "13/09/2026"
+                    },
+                    "descripcio": "Mòdul GPS per GPIO que es pot connectar a una placa per proporcionar dades d'ubicació mitjançant senyals de satèl·lit."
+                },
+                {
+                    "codi": "PR005",
+                    "nom": "ESP32 DevKit",
+                    "categories": [
+                        "IoT",
+                        "Programació",
+                        "Microcontroladors"
+                    ],
+                    "tags": [
+                        "WiFi",
+                        "Bluetooth",
+                        "Microcontrolador",
+                        "GPIO"
+                    ],
+                    "opcions": [],
+                    "preu": 12.90,
+                    "valoracio": 4.7,
+                    "estoc": 42,
+                    "incorporacio": {
+                        "dataIncorporacio": "21/09/2026",
+                        "dataIniciPreventa": "14/09/2026"
+                    },
+                    "descripcio": "Placa de desenvolupament basada en ESP32, adequada per a projectes d'Internet de les coses i automatització."
+                },
+                {
+                    "codi": "PR006",
+                    "nom": "Kit sensor ambiental",
+                    "categories": [
+                        "Sensors",
+                        "IoT",
+                        "Mesurament ambiental"
+                    ],
+                    "tags": [
+                        "Temperatura",
+                        "Humitat",
+                        "Pressió",
+                        "Sensor"
+                    ],
+                    "opcions": [],
+                    "preu": 24.95,
+                    "valoracio": 4.2,
+                    "estoc": 18,
+                    "incorporacio": {
+                        "dataIncorporacio": "22/09/2026",
+                        "dataIniciPreventa": "15/09/2026"
+                    },
+                    "descripcio": "Kit de sensors per mesurar diferents valors ambientals i integrar-les en projectes."
+                },
+                {
+                    "codi": "PR007",
+                    "nom": "Teclat Mecànic RGB",
+                    "categories": [
+                        "Perifèrics",
+                        "Gaming"
+                    ],
+                    "tags": [
+                        "Mecànic",
+                        "RGB",
+                        "USB",
+                        "QWERTY"
+                    ],
+                    "opcions": [],
+                    "preu": 59.99,
+                    "valoracio": 4.5,
+                    "estoc": 12,
+                    "incorporacio": {
+                        "dataIncorporacio": "22/09/2026",
+                        "dataIniciPreventa": "15/09/2026"
+                    },
+                    "descripcio": "Teclat mecànic amb il·luminació RGB, connexió USB i disseny orientat a gaming i escriptura."
+                },
+                {
+                    "codi": "PR008",
+                    "nom": "SSD NVMe 1TB",
+                    "categories": [
+                        "Emmagatzematge",
+                        "Informàtica"
+                    ],
+                    "tags": [
+                        "NVMe",
+                        "1TB",
+                        "PCIe",
+                        "Alta velocitat"
+                    ],
+                    "opcions": [],
+                    "preu": 74.99,
+                    "valoracio": 4.7,
+                    "estoc": 19,
+                    "incorporacio": {
+                        "dataIncorporacio": "23/09/2026",
+                        "dataIniciPreventa": "16/09/2026"
+                    },
+                    "descripcio": "Disc SSD NVMe d'1 TB pensada per oferir altes velocitats de lectura i escriptura."
+                },
+                {
+                    "codi": "PR009",
+                    "nom": "Adaptador USB-C Multiport",
+                    "categories": [
+                        "Accessoris",
+                        "Connectivitat"
+                    ],
+                    "tags": [
+                        "USB-C",
+                        "HDMI",
+                        "USB 3.0",
+                        "Ethernet"
+                    ],
+                    "opcions": [],
+                    "preu": 39.95,
+                    "valoracio": 4.1,
+                    "estoc": 25,
+                    "incorporacio": {
+                        "dataIncorporacio": "24/09/2026",
+                        "dataIniciPreventa": "17/09/2026"
+                    },
+                    "descripcio": "Adaptador compacte amb diversos ports per ampliar les opcions de connectivitat d'ordinadors portàtils."
+                },
+                {
+                    "codi": "PR010",
+                    "nom": "Monitor 24 polzades Full HD",
+                    "categories": [
+                        "Monitors",
+                        "Informàtica"
+                    ],
+                    "tags": [
+                        "24 polzades",
+                        "Full HD",
+                        "75Hz",
+                        "IPS"
+                    ],
+                    "opcions": [],
+                    "preu": 129.90,
+                    "valoracio": 4.3,
+                    "estoc": 10,
+                    "incorporacio": {
+                        "dataIncorporacio": "24/09/2026",
+                        "dataIniciPreventa": "17/09/2026"
+                    },
+                    "descripcio": "Monitor IPS de 24 polzades amb resolució Full HD i freqüència de refresc de 75 Hz."
+                },
+                {
+                    "codi": "PR011",
+                    "nom": "Bateria portàtil 20.000 mAh",
+                    "categories": [
+                        "Accessoris",
+                        "Energia"
+                    ],
+                    "tags": [
+                        "20.000 mAh",
+                        "USB-C",
+                        "Càrrega ràpida",
+                        "Portàtil"
+                    ],
+                    "opcions": [],
+                    "preu": 29.90,
+                    "valoracio": 4.5,
+                    "estoc": 34,
+                    "incorporacio": {
+                        "dataIncorporacio": "25/09/2026",
+                        "dataIniciPreventa": "18/09/2026"
+                    },
+                    "descripcio": "Bateria externa de gran capacitat amb connexió USB-C i suport per a càrrega ràpida de dispositius."
+                },
+                {
+                    "codi": "PR012",
+                    "nom": "Kit de Robòtica Educativa",
+                    "categories": [
+                        "Robòtica",
+                        "Educació",
+                        "Programació"
+                    ],
+                    "tags": [
+                        "Robòtica",
+                        "Sensors",
+                        "Motors",
+                        "Programació"
+                    ],
+                    "opcions": [],
+                    "preu": 79.95,
+                    "valoracio": 4.6,
+                    "estoc": 9,
+                    "incorporacio": {
+                        "dataIncorporacio": "26/09/2026",
+                        "dataIniciPreventa": "19/09/2026"
+                    },
+                    "descripcio": "Kit educatiu amb sensors, motors i components per construir i programar petits sistemes."
+                },
+                {
+                    "codi": "PR013",
+                    "nom": "Kit de Cablejat Electrònic",
+                    "categories": [
+                        "Cablejat i connexions",
+                        "Accessoris",
+                        "DIY"
+                    ],
+                    "tags": [
+                        "Jumper",
+                        "Dupont",
+                        "GPIO",
+                        "Protoboard"
+                    ],
+                    "opcions": [],
+                    "preu": 16.50,
+                    "valoracio": 4.4,
+                    "estoc": 38,
+                    "incorporacio": {
+                        "dataIncorporacio": "28/09/2026",
+                        "dataIniciPreventa": "21/09/2026"
+                    },
+                    "descripcio": "Conjunt de cables i accessoris per realitzar connexions en protoboards i projectes amb plaques de desenvolupament."
+                }
+            ]
+        }
+    ]
+}
