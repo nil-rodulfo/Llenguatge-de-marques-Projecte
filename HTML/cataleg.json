@@ -1,7 +1,9 @@
 {
-    "nom": "Tech & Variables",
-    "moneda": "EUR",
-    "ultimaActualitzacio": "09/12/2026",
+    "botiga": {
+        "nom": "Tech & Variables",
+        "moneda": "EUR",
+        "ultimaActualitzacio": "09/12/2026"
+    },
     "catalegs": [
         {
             "tipus": "Electrònica",
@@ -20,10 +22,11 @@
                         "Infrarroig",
                         "Portàtil"
                     ],
-                    "opcions": [],
+                    "opcions": null,
                     "preu": 185,
                     "valoracio": 4.3,
                     "estoc": 8,
+                    "disponible": true,
                     "incorporacio": {
                         "dataIncorporacio": "01/01/1970",
                         "dataIniciPreventa": "25/12/1969"
@@ -54,7 +57,8 @@
                     ],
                     "preu": 89.90,
                     "valoracio": 4.8,
-                    "estoc": 15,
+                    "estoc": 0,
+                    "disponible": false,
                     "incorporacio": {
                         "dataIncorporacio": "15/09/2026",
                         "dataIniciPreventa": "08/09/2026"
@@ -75,10 +79,11 @@
                         "Bluetooth",
                         "GPIO"
                     ],
-                    "opcions": [],
+                    "opcions": null,
                     "preu": 27.50,
                     "valoracio": 4.6,
                     "estoc": 31,
+                    "disponible": true,
                     "incorporacio": {
                         "dataIncorporacio": "18/09/2026",
                         "dataIniciPreventa": "11/09/2026"
@@ -98,10 +103,11 @@
                         "Satèl·lit",
                         "Ubicació"
                     ],
-                    "opcions": [],
+                    "opcions": null,
                     "preu": 14.95,
                     "valoracio": 3.8,
                     "estoc": 23,
+                    "disponible": true,
                     "incorporacio": {
                         "dataIncorporacio": "20/09/2026",
                         "dataIniciPreventa": "13/09/2026"
@@ -122,10 +128,11 @@
                         "Microcontrolador",
                         "GPIO"
                     ],
-                    "opcions": [],
+                    "opcions": null,
                     "preu": 12.90,
                     "valoracio": 4.7,
                     "estoc": 42,
+                    "disponible": true,
                     "incorporacio": {
                         "dataIncorporacio": "21/09/2026",
                         "dataIniciPreventa": "14/09/2026"
@@ -146,10 +153,11 @@
                         "Pressió",
                         "Sensor"
                     ],
-                    "opcions": [],
+                    "opcions": null,
                     "preu": 24.95,
                     "valoracio": 4.2,
                     "estoc": 18,
+                    "disponible": true,
                     "incorporacio": {
                         "dataIncorporacio": "22/09/2026",
                         "dataIniciPreventa": "15/09/2026"
@@ -169,10 +177,11 @@
                         "USB",
                         "QWERTY"
                     ],
-                    "opcions": [],
+                    "opcions": null,
                     "preu": 59.99,
                     "valoracio": 4.5,
                     "estoc": 12,
+                    "disponible": true,
                     "incorporacio": {
                         "dataIncorporacio": "22/09/2026",
                         "dataIniciPreventa": "15/09/2026"
@@ -192,10 +201,11 @@
                         "PCIe",
                         "Alta velocitat"
                     ],
-                    "opcions": [],
+                    "opcions": null,
                     "preu": 74.99,
                     "valoracio": 4.7,
                     "estoc": 19,
+                    "disponible": true,
                     "incorporacio": {
                         "dataIncorporacio": "23/09/2026",
                         "dataIniciPreventa": "16/09/2026"
@@ -215,10 +225,11 @@
                         "USB 3.0",
                         "Ethernet"
                     ],
-                    "opcions": [],
+                    "opcions": null,
                     "preu": 39.95,
                     "valoracio": 4.1,
-                    "estoc": 25,
+                    "estoc": 0,
+                    "disponible": false,
                     "incorporacio": {
                         "dataIncorporacio": "24/09/2026",
                         "dataIniciPreventa": "17/09/2026"
@@ -238,10 +249,11 @@
                         "75Hz",
                         "IPS"
                     ],
-                    "opcions": [],
+                    "opcions": null,
                     "preu": 129.90,
                     "valoracio": 4.3,
                     "estoc": 10,
+                    "disponible": true,
                     "incorporacio": {
                         "dataIncorporacio": "24/09/2026",
                         "dataIniciPreventa": "17/09/2026"
@@ -261,10 +273,11 @@
                         "Càrrega ràpida",
                         "Portàtil"
                     ],
-                    "opcions": [],
+                    "opcions": null,
                     "preu": 29.90,
                     "valoracio": 4.5,
                     "estoc": 34,
+                    "disponible": true,
                     "incorporacio": {
                         "dataIncorporacio": "25/09/2026",
                         "dataIniciPreventa": "18/09/2026"
@@ -285,10 +298,11 @@
                         "Motors",
                         "Programació"
                     ],
-                    "opcions": [],
+                    "opcions": null,
                     "preu": 79.95,
                     "valoracio": 4.6,
-                    "estoc": 9,
+                    "estoc": 0,
+                    "disponible": false,
                     "incorporacio": {
                         "dataIncorporacio": "26/09/2026",
                         "dataIniciPreventa": "19/09/2026"
@@ -309,10 +323,11 @@
                         "GPIO",
                         "Protoboard"
                     ],
-                    "opcions": [],
+                    "opcions": null,
                     "preu": 16.50,
                     "valoracio": 4.4,
                     "estoc": 38,
+                    "disponible": true,
                     "incorporacio": {
                         "dataIncorporacio": "28/09/2026",
                         "dataIniciPreventa": "21/09/2026"
