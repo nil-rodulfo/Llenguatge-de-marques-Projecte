@@ -1,0 +1,395 @@
+{
+  "?xml": {
+    "@_version": "1.0",
+    "@_encoding": "UTF-8",
+    "@_standalone": "no"
+  },
+  "botiga": {
+    "cataleg": {
+      "producte": [
+        {
+          "codi": "PR001",
+          "nom": "Flipper Zero",
+          "categories": {
+            "categoria": [
+              "Hacking",
+              "Xarxes",
+              "Eina"
+            ]
+          },
+          "tags": {
+            "tag": [
+              "RFID",
+              "NFC",
+              "Infraroig",
+              "Portàtil"
+            ]
+          },
+          "opcions": "",
+          "preu": 185,
+          "valoracio": "4,3",
+          "estoc": 8,
+          "dataIncorporacio": {
+            "#text": "01/01/1970",
+            "@_mostrarAbans": "no",
+            "@_quanMostrar": "25/12/1969"
+          },
+          "descripcio": "Dispositiu portàtil multifuncional pensat per interactuar amb sistemes de control d'accés i diferents protocols sense fil."
+        },
+        {
+          "codi": "PR002",
+          "nom": "Raspberry Pi 5",
+          "categories": {
+            "categoria": [
+              "Informàtica",
+              "Microordinadors",
+              "Programació"
+            ]
+          },
+          "tags": {
+            "tag": [
+              "Microordinador",
+              "Linux",
+              "GPIO"
+            ]
+          },
+          "opcions": {
+            "opcio": {
+              "valor": [
+                "4 GB",
+                "8 GB"
+              ],
+              "@_nom": "RAM"
+            }
+          },
+          "preu": "89,90",
+          "valoracio": "4,8",
+          "estoc": 15,
+          "dataIncorporacio": {
+            "#text": "15/09/2026",
+            "@_mostrarAbans": "no",
+            "@_quanMostrar": "08/09/2026"
+          },
+          "descripcio": "Microordinador compacte amb gran capacitat de processament, connexions GPIO i suport per a diferents sistemes operatius."
+        },
+        {
+          "codi": "PR003",
+          "nom": "Arduino Uno R4 WiFi",
+          "categories": {
+            "categoria": [
+              "Microcontroladors",
+              "Programació",
+              "IoT"
+            ]
+          },
+          "tags": {
+            "tag": [
+              "Microcontrolador",
+              "WiFi",
+              "Bluetooth",
+              "GPIO"
+            ]
+          },
+          "opcions": "",
+          "preu": "27,50",
+          "valoracio": "4,6",
+          "estoc": 31,
+          "dataIncorporacio": {
+            "#text": "18/09/2026",
+            "@_mostrarAbans": "no",
+            "@_quanMostrar": "11/09/2026"
+          },
+          "descripcio": "Placa de desenvolupament amb microcontrolador, connectivitat sense fil i múltiples entrades i sortides digitals i analògiques."
+        },
+        {
+          "codi": "PR004",
+          "nom": "Mòdul GPS",
+          "categories": {
+            "categoria": [
+              "GPS",
+              "Navegació i posicionament"
+            ]
+          },
+          "tags": {
+            "tag": [
+              "GPS",
+              "GPIO",
+              "Satèl·lit",
+              "Ubicació"
+            ]
+          },
+          "opcions": "",
+          "preu": "14,95",
+          "valoracio": "3,8",
+          "estoc": 23,
+          "dataIncorporacio": {
+            "#text": "20/09/2026",
+            "@_mostrarAbans": "no",
+            "@_quanMostrar": "13/09/2026"
+          },
+          "descripcio": "Mòdul GPS per GPIO que es pot connectar a una placa per proporcionar dades d'ubicació mitjançant senyals de satèl·lit."
+        },
+        {
+          "codi": "PR005",
+          "nom": "ESP32 DevKit",
+          "categories": {
+            "categoria": [
+              "IoT",
+              "Programació",
+              "Microcontroladors"
+            ]
+          },
+          "tags": {
+            "tag": [
+              "WiFi",
+              "Bluetooth",
+              "Microcontrolador",
+              "GPIO"
+            ]
+          },
+          "opcions": "",
+          "preu": "12,90",
+          "valoracio": "4,7",
+          "estoc": 42,
+          "dataIncorporacio": {
+            "#text": "21/09/2026",
+            "@_mostrarAbans": "no",
+            "@_quanMostrar": "14/09/2026"
+          },
+          "descripcio": "Placa de desenvolupament basada en ESP32, adequada per a projectes d'Internet de les coses i automatització."
+        },
+        {
+          "codi": "PR006",
+          "nom": "Kit Sensor Ambiental",
+          "categories": {
+            "categoria": [
+              "Sensors",
+              "IoT",
+              "Mesurament ambiental"
+            ]
+          },
+          "tags": {
+            "tag": [
+              "Temperatura",
+              "Humitat",
+              "Pressió",
+              "Sensor"
+            ]
+          },
+          "opcions": "",
+          "preu": "24,95",
+          "valoracio": "4,2",
+          "estoc": 18,
+          "dataIncorporacio": {
+            "#text": "22/09/2026",
+            "@_mostrarAbans": "no",
+            "@_quanMostrar": "15/09/2026"
+          },
+          "descripcio": "Kit de sensors per mesurar diferents valors ambientals i integrar-les en projectes."
+        },
+        {
+          "codi": "PR007",
+          "nom": "Teclat Mecànic RGB",
+          "categories": {
+            "categoria": [
+              "Perifèrics",
+              "Gaming"
+            ]
+          },
+          "tags": {
+            "tag": [
+              "Mecànic",
+              "RGB",
+              "USB",
+              "QWERTY"
+            ]
+          },
+          "opcions": "",
+          "preu": "59,99",
+          "valoracio": "4,5",
+          "estoc": 12,
+          "dataIncorporacio": {
+            "#text": "22/09/2026",
+            "@_mostrarAbans": "no",
+            "@_quanMostrar": "15/09/2026"
+          },
+          "descripcio": "Teclat mecànic amb il·luminació RGB, connexió USB i disseny orientat a gaming i escriptura."
+        },
+        {
+          "codi": "PR008",
+          "nom": "SSD NVMe 1TB",
+          "categories": {
+            "categoria": [
+              "Emmagatzematge",
+              "Informàtica"
+            ]
+          },
+          "tags": {
+            "tag": [
+              "NVMe",
+              "1TB",
+              "PCIe",
+              "Alta velocitat"
+            ]
+          },
+          "opcions": "",
+          "preu": "74,99",
+          "valoracio": "4,7",
+          "estoc": 19,
+          "dataIncorporacio": {
+            "#text": "23/09/2026",
+            "@_mostrarAbans": "no",
+            "@_quanMostrar": "16/09/2026"
+          },
+          "descripcio": "Disc SSD NVMe d'1 TB pensada per oferir altes velocitats de lectura i escriptura."
+        },
+        {
+          "codi": "PR009",
+          "nom": "Adaptador USB-C Multiport",
+          "categories": {
+            "categoria": [
+              "Accessoris",
+              "Connectivitat"
+            ]
+          },
+          "tags": {
+            "tag": [
+              "USB-C",
+              "HDMI",
+              "USB 3.0",
+              "Ethernet"
+            ]
+          },
+          "opcions": "",
+          "preu": "39,95",
+          "valoracio": "4,1",
+          "estoc": 25,
+          "dataIncorporacio": {
+            "#text": "24/09/2026",
+            "@_mostrarAbans": "no",
+            "@_quanMostrar": "17/09/2026"
+          },
+          "descripcio": "Adaptador compacte amb diversos ports per ampliar les opcions de connectivitat d'ordinadors portàtils."
+        },
+        {
+          "codi": "PR010",
+          "nom": "Monitor 24 polzades Full HD",
+          "categories": {
+            "categoria": [
+              "Monitors",
+              "Informàtica"
+            ]
+          },
+          "tags": {
+            "tag": [
+              "24 polzades",
+              "Full HD",
+              "75Hz",
+              "IPS"
+            ]
+          },
+          "opcions": "",
+          "preu": "129,90",
+          "valoracio": "4,3",
+          "estoc": 10,
+          "dataIncorporacio": {
+            "#text": "24/09/2026",
+            "@_mostrarAbans": "no",
+            "@_quanMostrar": "17/09/2026"
+          },
+          "descripcio": "Monitor IPS de 24 polzades amb resolució Full HD i freqüència de refresc de 75 Hz."
+        },
+        {
+          "codi": "PR011",
+          "nom": "Bateria portàtil 20.000 mAh",
+          "categories": {
+            "categoria": [
+              "Accessoris",
+              "Energia"
+            ]
+          },
+          "tags": {
+            "tag": [
+              "20.000 mAh",
+              "USB-C",
+              "Càrrega ràpida",
+              "Portàtil"
+            ]
+          },
+          "opcions": "",
+          "preu": "29,90",
+          "valoracio": "4,5",
+          "estoc": 34,
+          "dataIncorporacio": {
+            "#text": "25/09/2026",
+            "@_mostrarAbans": "no",
+            "@_quanMostrar": "18/09/2026"
+          },
+          "descripcio": "Bateria externa de gran capacitat amb connexió USB-C i suport per a càrrega ràpida de dispositius."
+        },
+        {
+          "codi": "PR012",
+          "nom": "Kit de Robòtica Educativa",
+          "categories": {
+            "categoria": [
+              "Robòtica",
+              "Educació",
+              "Programació"
+            ]
+          },
+          "tags": {
+            "tag": [
+              "Robòtica",
+              "Sensors",
+              "Motors",
+              "Programació"
+            ]
+          },
+          "opcions": "",
+          "preu": "79,95",
+          "valoracio": "4,6",
+          "estoc": 9,
+          "dataIncorporacio": {
+            "#text": "26/09/2026",
+            "@_mostrarAbans": "no",
+            "@_quanMostrar": "19/09/2026"
+          },
+          "descripcio": "Kit educatiu amb sensors, motors i components per construir i programar petits sistemes."
+        },
+        {
+          "codi": "PR013",
+          "nom": "Kit de Cablejat Electrònic",
+          "categories": {
+            "categoria": [
+              "Cablejat i connexions",
+              "Accessoris",
+              "DIY"
+            ]
+          },
+          "tags": {
+            "tag": [
+              "Jumper",
+              "Dupont",
+              "GPIO",
+              "Protoboard"
+            ]
+          },
+          "opcions": "",
+          "preu": "16,50",
+          "valoracio": "4,4",
+          "estoc": 38,
+          "dataIncorporacio": {
+            "#text": "28/09/2026",
+            "@_mostrarAbans": "no",
+            "@_quanMostrar": "21/09/2026"
+          },
+          "descripcio": "Conjunt de cables i accessoris per realitzar connexions en protoboards i projectes amb plaques de desenvolupament."
+        }
+      ],
+      "@_tipus": "Electrònica"
+    },
+    "@_nom": "Tech & Variables",
+    "@_moneda": "EUR",
+    "@_ultimaActualitzacio": "09/10/2026"
+  }
+}
